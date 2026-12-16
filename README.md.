@@ -1,0 +1,107 @@
+# CRM Data Quality Analysis
+
+An SQL-based data quality project focused on identifying missing email addresses, duplicate company records, and CRM data inconsistencies.
+
+The project combines SQL analysis with an interactive dashboard to make data quality issues easier to identify, review, and understand.
+
+## Project Overview
+
+The analysis uses a synthetic CRM dataset containing 30 company records.
+
+The main objectives are:
+- Identify missing email addresses.
+- Detect potential duplicate company records.
+- Analyse data quality issues across CRM statuses.
+- Summarise records requiring further review.
+- Present findings through an interactive dashboard.
+
+## Key Findings
+
+| Metric | Result |
+|---|---:|
+| Total records | 30 |
+| Records with identified issues | 9 |
+| Duplicate records | 4 |
+| Missing email records | 5 |
+| Records without identified issues | 21 |
+| Flagged for review | 30.0% |
+
+## Data Quality Rules
+
+**Missing Email**
+
+Records with a NULL, empty, or whitespace-only email field.
+
+**Duplicate Record**
+
+Records sharing the same normalized company name and non-empty email address, but having different company IDs.
+
+**No Issue**
+
+Records that do not meet either issue condition.
+
+Missing Email takes priority over Duplicate Record during classification.
+
+## SQL Analysis
+
+The SQL analysis includes:
+1. Dataset inspection
+2. Total record count
+3. CRM status distribution
+4. Missing email analysis
+5. Duplicate record detection
+6. Data quality issue classification
+7. Issues by CRM status
+8. Final business summary
+
+## Interactive Dashboard
+
+The dashboard provides:
+- KPI summaries
+- Issue distribution charts
+- CRM status breakdown
+- Filters by status, country, and issue type
+- Record search
+- Detailed company record table
+- Recommended review actions
+
+## Tools & Technologies
+
+- SQLite
+- SQL
+- HTML
+- CSS
+- JavaScript
+- Chart.js
+- AI-assisted dashboard development
+
+## Project Structure
+
+```text
+crm-data-quality-analysis/
+├── dataset/
+├── sql/
+│   └── crm_data_quality_analysis.sql
+├── docs/
+│   └── methodology.md
+├── dashboard/
+│   └── index.html
+└── README.md
+```
+
+## Methodology
+
+The full methodology, classification rules, analytical approach, and limitations are documented in:
+
+`docs/methodology.md`
+
+## Limitations
+
+- The dataset is synthetic and contains 30 records.
+- Duplicate detection identifies potential duplicates for manual review.
+- The flagged-for-review percentage is based only on the two checks defined in this project; it is not a comprehensive data quality score.
+- No records are automatically merged or modified.
+
+## Project Purpose
+
+This project demonstrates practical SQL-based data quality analysis, structured issue classification, data validation, and AI-assisted dashboard development.
