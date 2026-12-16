@@ -1,1 +1,32 @@
 
+company_id	company_name	country	industry	crm_status	email	created_date
+1001	Northstar Software	Germany	Software	Active	anna@northstar.de	2024-01-15
+1002	BluePeak Consulting	UK	Consulting	Active	mark@bluepeak.co.uk	2024-02-03
+1003	GreenField Tech	United States	Software	Lead		2024-02-18
+1004	UrbanNest Group	France	Real Estate	Active	contact@urbannest.fr	2024-03-01
+1005	BrightPath Media	Germany	Marketing	Inactive	info@brightpath.de	2024-03-12
+1006	NovaCore Systems	USA	Software	Active	sales@novacore.com	2024-03-20
+1007	Silverline Finance	Spain	Finance	Lead	hello@silverline.es	2024-04-02
+1008	CedarWorks Ltd	UK	Manufacturing	Active		2024-04-11
+1009	PeakPoint Analytics	Germany	Software	Lead	team@peakpoint.de	2024-04-22
+1010	OceanView Travel	France	Travel	Inactive	info@oceanview.fr	2024-05-05
+1011	RedStone Logistics	Netherlands	Logistics	Active	ops@redstone.nl	2024-05-19
+1012	MapleBridge Health	United States	Healthcare	Lead	contact@maplebridge.com	2024-06-02
+1013	CloudNine Digital	Germany	Software	Active	hello@cloudnine.de	2024-06-15
+1014	Evergreen Foods	Spain	Food	Active	sales@evergreen.es	2024-06-28
+1015	SummitEdge Partners	UK	Consulting	Lead		2024-07-09
+1016	BluePeak Consulting	UK	Consulting	Active	mark@bluepeak.co.uk	2024-02-03
+1017	Atlas Mobility	USA	Transport	Inactive	info@atlasmobility.com	2024-07-21
+1018	LumenWorks	France	Software	Lead	hello@lumenworks.fr	2024-08-04
+1019	IronGate Security	Germany	Security	Active	contact@irongate.de	2024-08-17
+1020	Willow & Co	Netherlands	Retail	Lead	team@willow.nl	2024-08-29
+1021	Pioneer Education	United States	Education	Active		2024-09-10
+1022	MetroBuild	Spain	Construction	Active	info@metrobuild.es	2024-09-23
+1023	Clearwater Energy	UK	Energy	Lead	sales@clearwater.co.uk	2024-10-06
+1024	Horizon Labs	Germany	Software	Active	contact@horizonlabs.de	2024-10-19
+1025	Oak & Stone	France	Retail	Inactive	hello@oakstone.fr	2024-11-01
+1026	Vertex Systems	United States	Software	Active	sales@vertex.com	2024-11-14
+1027	Riverbank Finance	Spain	Finance	Lead		2024-11-27
+1028	Crownline Logistics	Netherlands	Logistics	Active	ops@crownline.nl	2024-12-10
+1029	BrightPath Media	Germany	Marketing	Inactive	info@brightpath.de	2024-03-12
+1030	NewLeaf Agriculture	UK	Agriculture	Lead	contact@newleaf.co.uk	2024-12-22
